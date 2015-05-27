@@ -1,4 +1,6 @@
 # Wc-gram
+This repository is a result of the [POINT 2015 Conference Datathon](http://point.zastone.ba/en/data-academy-datathon/). The project is a continuation of the [Data Academy workshop in Skopje in March 2015](http://communityboostr.org/news/lets-advocate-bike-lanes-skopje-summary-macedonian-workshop).
+
 ## Timeline and goals
 
 ### End goal: 
@@ -54,3 +56,7 @@ Date: End of July
 * Banner 
 * Memes 
 * Spreadsheet of all media, bloggers and other contacts needed for promotion
+
+Apps buttons:
+
+
